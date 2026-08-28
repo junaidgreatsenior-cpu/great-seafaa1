@@ -258,3 +258,37 @@ color:rgb(2, 2, 121);
     border: none;
     color: white;
 }
+
+footer{
+    background-color: rgb(12, 12, 47);
+    color: white;
+}
+footer section{
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    padding: 20px;
+}
+footer section div{
+    width: 40%;
+}
+footer section div h1{
+    font-size: 10px;
+    text-transform: uppercase;
+    padding-bottom: 10px;
+}
+footer section div p{
+    font-size: 10px;
+    padding-bottom: 5%;
+}
+footer section div div{
+    display: flex;
+    gap: 10px;
+}
+footer section div div i{
+    background-color: rgb(94, 71, 247);
+    padding: 5px;
+    border-radius: 100px;
+    color: white;
+    font-size: 10px;
+}
